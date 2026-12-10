@@ -184,7 +184,7 @@ export function StyleGuide() {
   const [moved, setMoved] = useState(false)
   const [heroKey, setHeroKey] = useState(0)
   const [mode, setMode] = useState<PlanMode>('existing')
-  const study = caseStudies[0]
+  const study = caseStudies.find((s) => s.id === 'venue-finder')!
 
   return (
     <div className="ds">
