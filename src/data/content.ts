@@ -54,41 +54,28 @@ export interface CaseStudy {
 
 export const caseStudies: CaseStudy[] = [
   {
-    id: 'venue-finder',
+    id: 'treeassist',
     number: '01',
-    title: 'Venue Finder',
+    title: 'TreeAssist',
     summary:
-      "Our marketplace was losing its supply because demand wasn't qualified. I rebuilt the discovery experience to connect buyers with the right venues faster.",
-    company: 'HeadBox',
-    district: 'HeadBox',
-    role: 'Sole product designer, team of 4 engineers · 2 months',
-    outcome: 'Conversion',
-    leadMetric: { value: '+30%', label: 'qualified inbound enquiries' },
-    supporting: ['Guests who shortlisted venues were 27% more likely to book', 'New paid Spotlight boost for hosts'],
-    system:
-      'Guests, hosts, Marketing, account managers · brief-to-lead workflow · AI parsing and automated lead routing',
-    tags: ['Marketplace', 'AI recommendation engine', 'Lead quality', 'New revenue line'],
-    existing: '13-step brief builder · 83% drop-off',
-    proposed: 'AI-assisted venue finder · 27% more likely to book',
-    slug: 'venue-finder',
-    video: { src: vfVideo, poster: vfVideoPoster },
+      '41% of new users quit before seeing value. I closed the knowledge gap with experienced researchers by teaching in small steps, and cut onboarding from 8 forms to 3.',
+    company: 'Findmypast',
+    district: 'Findmypast',
+    role: 'Product Designer · 2 months, 2-week experiment cycles',
+    outcome: 'Activation',
+    leadMetric: { value: '+18%', label: 'free-trial starts' },
+    supporting: ['+8% trial-to-subscription conversion', '-13% onboarding drop-off'],
+    system: 'PM, data science, engineering · sign-up-to-subscription funnel · record matching replaces manual entry',
+    tags: ['Education', 'AI smart matching', 'Progressive disclosure', 'Subscription', 'Experimentation'],
+    cardTagCount: 5, // shows all five chips on the card
+    existing: '8 onboarding forms · blank tree · 41% dropped off before value',
+    proposed: '3 forms + AI-suggested relatives',
+    slug: 'tree-assist',
+    video: { src: taVideo, poster: taVideoPoster, background: '#60a38e' }, // the clip's green, so nothing flashes
     images: [
-      {
-        src: vfSuggestions,
-        alt: 'The Venue Finder initial suggestions screen: two Spotlight venue cards, Junsei and Caia in Marylebone, each with I’m interested and Not for me buttons, beside a map of 32 venues in London and a How does HeadBox work panel.',
-      },
-      {
-        src: vfJourney,
-        alt: 'The Venue Finder 2.0 desktop prompt-input flow in Figma: a journey map with notes above the Start, Prompt and 1st recommendations screens, each annotated.',
-      },
-      {
-        src: vfPhone,
-        alt: 'A hand holding a phone and tapping the HeadBox Venue Finder screen: a Junsei venue card with Spotlight and Responds fast tags and I’m interested and Not for me buttons',
-      },
-      {
-        src: vfDesktop,
-        alt: 'A tablet showing Venue Finder options with venue cards, a map and a How does HeadBox work panel',
-      },
+      { src: taDesktop, alt: 'The Findmypast family tree on desktop with a next-steps checklist on the canvas' },
+      { src: taPhones, alt: 'Five phones showing the TreeAssist onboarding on the Findmypast mobile site' },
+      { src: taLanding, alt: 'The Findmypast landing page with a short "Let\'s start with you" sign-up form' },
     ],
   },
   {
@@ -126,28 +113,41 @@ export const caseStudies: CaseStudy[] = [
     ],
   },
   {
-    id: 'treeassist',
+    id: 'venue-finder',
     number: '03',
-    title: 'TreeAssist',
+    title: 'Venue Finder',
     summary:
-      '41% of new users quit before seeing value. I closed the knowledge gap with experienced researchers by teaching in small steps, and cut onboarding from 8 forms to 3.',
-    company: 'Findmypast',
-    district: 'Findmypast',
-    role: 'Product Designer · 2 months, 2-week experiment cycles',
-    outcome: 'Activation',
-    leadMetric: { value: '+18%', label: 'free-trial starts' },
-    supporting: ['+8% trial-to-subscription conversion', '-13% onboarding drop-off'],
-    system: 'PM, data science, engineering · sign-up-to-subscription funnel · record matching replaces manual entry',
-    tags: ['Education', 'AI smart matching', 'Progressive disclosure', 'Subscription', 'Experimentation'],
-    cardTagCount: 5, // shows all five chips on the card
-    existing: '8 onboarding forms · blank tree · 41% dropped off before value',
-    proposed: '3 forms + AI-suggested relatives',
-    slug: 'tree-assist',
-    video: { src: taVideo, poster: taVideoPoster, background: '#60a38e' }, // the clip's green, so nothing flashes
+      "Our marketplace was losing its supply because demand wasn't qualified. I rebuilt the discovery experience to connect buyers with the right venues faster.",
+    company: 'HeadBox',
+    district: 'HeadBox',
+    role: 'Sole product designer, team of 4 engineers · 2 months',
+    outcome: 'Conversion',
+    leadMetric: { value: '+30%', label: 'qualified inbound enquiries' },
+    supporting: ['Guests who shortlisted venues were 27% more likely to book', 'New paid Spotlight boost for hosts'],
+    system:
+      'Guests, hosts, Marketing, account managers · brief-to-lead workflow · AI parsing and automated lead routing',
+    tags: ['Marketplace', 'AI recommendation engine', 'Lead quality', 'New revenue line'],
+    existing: '13-step brief builder · 83% drop-off',
+    proposed: 'AI-assisted venue finder · 27% more likely to book',
+    slug: 'venue-finder',
+    video: { src: vfVideo, poster: vfVideoPoster },
     images: [
-      { src: taDesktop, alt: 'The Findmypast family tree on desktop with a next-steps checklist on the canvas' },
-      { src: taPhones, alt: 'Five phones showing the TreeAssist onboarding on the Findmypast mobile site' },
-      { src: taLanding, alt: 'The Findmypast landing page with a short "Let\'s start with you" sign-up form' },
+      {
+        src: vfSuggestions,
+        alt: 'The Venue Finder initial suggestions screen: two Spotlight venue cards, Junsei and Caia in Marylebone, each with I’m interested and Not for me buttons, beside a map of 32 venues in London and a How does HeadBox work panel.',
+      },
+      {
+        src: vfJourney,
+        alt: 'The Venue Finder 2.0 desktop prompt-input flow in Figma: a journey map with notes above the Start, Prompt and 1st recommendations screens, each annotated.',
+      },
+      {
+        src: vfPhone,
+        alt: 'A hand holding a phone and tapping the HeadBox Venue Finder screen: a Junsei venue card with Spotlight and Responds fast tags and I’m interested and Not for me buttons',
+      },
+      {
+        src: vfDesktop,
+        alt: 'A tablet showing Venue Finder options with venue cards, a map and a How does HeadBox work panel',
+      },
     ],
   },
 ]
